@@ -19,6 +19,90 @@ On this page we give an overview on the continuous progress for Kicksecure (and 
 }}
 
 = arraybolt3 =
+== 2026-12-27 ==
+=== Sixth wave of AI refactor code review #15 ===
+Date: 2026-12-27
+
+Merged AI fixes for, and implemented many of my own fixes for, bugs in tor-control-panel. Also reviewed and merged user-sysmaint-split and vm-config-dist.
+
+== 2026-12-26 ==
+=== Sixth wave of AI refactor code review #14 ===
+Date: 2026-12-26
+
+Reviewed and merged tb-starter and tb-updater.
+
+== 2026-12-25 ==
+=== Sixth wave of AI refactor code review #13 ===
+Date: 2026-12-25
+
+Finally finished work on and pushed systemcheck.
+
+== 2026-12-24 ==
+=== Sixth wave of AI refactor code review #12 ===
+Date: 2026-12-24
+
+Still working on systemcheck.
+
+== 2026-12-23 ==
+=== Sixth wave of AI refactor code review #11 ===
+Date: 2026-12-23
+
+Continue to work through systemcheck.
+
+== 2026-12-22 ==
+=== Sixth wave of AI refactor code review #10 ===
+Date: 2026-12-22
+
+Spent most of my time on systemcheck. Also created a preliminary review of emerg-shutdown using Gemini Carbon, will be investigating the issues it reported in more detail.
+
+== 2026-12-21 ==
+=== Sixth wave of AI refactor code review #9 ===
+Date: 2026-12-21
+
+Reviewed and merged more repositories, including a re-review of security-misc.
+
+== 2026-12-20 ==
+=== Sixth wave of AI refactor code review #8 ===
+Date: 2026-12-20
+
+Spent most of the time reviewing and fixing up emerg-shutdown, which AI had added an inotify-based device detection feature to. Did additional review and merge after getting security-misc done.
+
+== 2026-12-19 ==
+=== Sixth wave of AI refactor code review #7 ===
+Date: 2026-12-19
+
+Finished work on sdwdate, continued working through repos. Left off in the middle of security-misc.
+
+== 2026-12-18 ==
+=== Sixth wave of AI refactor code review #6 ===
+Date: 2026-12-18
+
+Reviewed and merged more repos. Stopped in the middle of sdwdate.
+
+== 2026-12-17 ==
+=== Sixth wave of AI refactor code review #5 ===
+Date: 2026-12-17
+
+Continued working through repos.
+
+== 2026-12-16 ==
+=== Sixth wave of AI refactor code review #4 ===
+Date: 2026-12-16
+
+Finished work on helper-scripts, fixing up some scripts and leaving todos for others. Also fixed an issue with genmkfile noted earlier during review.
+
+== 2026-12-15 ==
+=== Sixth wave of AI refactor code review #3 ===
+Date: 2026-12-15
+
+Reviewed and merged more repos. Spent the most time on helper-scripts.
+
+== 2026-12-14 ==
+=== Sixth wave of AI refactor code review #2 ===
+Date: 2026-12-14
+
+Reviewed and merged more repos. Spent the most time on genmkfile.
+
 == 2026-12-13 ==
 === Sixth wave of AI refactor code review #1 ===
 Date: 2026-12-13
